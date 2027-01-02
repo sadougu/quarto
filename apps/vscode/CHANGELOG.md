@@ -2,7 +2,7 @@
 
 ## 1.143.0 (Unreleased)
 
-- Fixed folding of sections that contain a callout, theorem or proof with a heading. The heading of such a block no longer ends the section around it (<https://github.com/quarto-dev/quarto/issues/915>).
+- Fixed folding of sections that contain a callout, theorem or proof with a heading. The heading of such a block no longer ends the section around it (<https://github.com/quarto-dev/quarto/pull/1287>).
 
 ## 1.142.0 (Release on 2026-12-22)
 
